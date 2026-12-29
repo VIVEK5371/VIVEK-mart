@@ -1,7 +1,7 @@
 {
   "name": "VIVEK MART \u2014 Fresh Grocery Delivery",
   "short_name": "VIVEK MART",
-  "description": "Fast Subhalaxmi grocery delivery storefront with full owner admin panel.",
+  "description": "Fast neighborhood grocery delivery storefront with full owner admin panel.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
